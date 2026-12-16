@@ -8,8 +8,7 @@ The AUA Main Building, the Paramaz Avedisian Building, the bridge between them a
 
 | Path | What it is |
 | --- | --- |
-| `Documents/Draft report.docx` (and `.pdf`) | Draft report, rubric order. 8 pages now; the limit is 4–6, so it needs cutting. |
-| `Documents/Project plan.docx` | Plan, scope, data checklist, status and remaining work |
+| `Documents/Shortest Walking Routes AUA Campus report.pdf` | The project report |
 | `Documents/AUA routes field log.xlsx` | All field timings (Times and Field data tabs) and the floor-plan photo log |
 | `Model/` | The network model: data, code, results (see `Model/README.md`) |
 | `Model/data/` | `nodes.csv` (110 points), `arcs.csv` (189 links with times), `parameters.csv`, `od_pairs.csv` (trips), `sheet_scales.csv` |
