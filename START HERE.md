@@ -49,22 +49,9 @@ MB floor 3 is level with PAB floor 1 (the bridge).
 ## Model rules (current)
 
 - Every link costs its measured time in seconds.
-- Elevator = arrival wait (ride from the furthest floor it serves + 13 s doors) + 13 s doors + ride. Ride: MB 4.5 s/floor; PAB 5.5 s + 3 s/floor.
+- Elevator = arrival wait (ride from the furthest floor it serves + 13 s doors) + 13 s doors + ride. Ride: MB 4.5 s/floor; PAB timed for every pair of floors (about 5 s/floor, 9 s from floor 0 to 1).
 - Peak hour multiplies corridors, bridge, MB main stairs, PAB central stairs and elevators by 1.5; evacuation and south stairs stay normal.
 
 ## Online tools (owner must share them with you)
 
 - Campus network editor + route calculator: https://claude.ai/artifact/EvYXMUfftcKaPMiseVoWcf
-- Draft report (live doc): https://claude.ai/artifact/CfxBCfR4YJn4ttjz1WCqtD
-- Project plan (live doc): https://claude.ai/artifact/MvJWdjPoC6M36J9Z1oa9JN
-- Field log (live sheet): https://claude.ai/artifact/AFxJFbvmeoLAQ76PEfyjua
-
-The files in this folder are copies from 16 Dec; edits to the online versions do not update them.
-
-## Still to do
-
-1. Choose the final 8–12 trips (from the class schedule) → `Model/data/od_pairs.csv`, add destination points in the editor.
-2. Field: elevator arrival waits (MB and PAB, peak and off-peak), peak-hour corridor times, PAB entrance → street, repeat single-trial values (MB stairs, MB elevator).
-3. Validation: walk 3–5 optimal routes with a stopwatch and compare with the model.
-4. Rerun `model.py` and `sensitivity.py`, update the report numbers, cut the report to 6 pages.
-5. Slides (10 min + 5 min Q&A, every member presents): route maps, the elevator-queue chart, the scenario table, recommendations.
