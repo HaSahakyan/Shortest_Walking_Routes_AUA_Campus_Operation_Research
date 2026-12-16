@@ -1,0 +1,14 @@
+COST RANGING (base case)
+Trip 1 MB1-ENT -> PAB4-NES: optimal 209.8 s (LP 209.8 s). Most sensitive route links: MB1-ENT->OUT-MB (+1 s), OUT-MB->OUT-PAB (+1 s), OUT-PAB->PAB0-ENT (+1 s). LP check: duals give 209.8 s, smallest reduced cost 0.00e+00 (all >= 0, so optimal)
+Trip 2 PAB0-ENT -> MB6-MSE: optimal 200.8 s (LP 200.8 s). Most sensitive route links: MB1-ELE->MB6-ELE (+14 s), MB1-ENT->MB1-SCC (+14 s), MB1-SCC->MB1-ELE (+14 s). LP check: duals give 200.8 s, smallest reduced cost 0.00e+00 (all >= 0, so optimal)
+Trip 3 MB2-SCW -> PAB2-CX: optimal 150.7 s (LP 150.7 s). Most sensitive route links: PAB1-BR->PAB1-CS (+1 s), MB2-MSW->MB3-MSW (+6 s), MB2-SCW->MB2-WW (+6 s). LP check: duals give 150.7 s, smallest reduced cost 0.00e+00 (all >= 0, so optimal)
+Trip 4 MB5-WW -> PAB3-CW: optimal 179.4 s (LP 179.4 s). Most sensitive route links: PAB1-BR->PAB1-CS (+1 s), PAB1-CS->PAB2-CS (+17 s), PAB2-CS->PAB3-CS (+17 s). LP check: duals give 179.4 s, smallest reduced cost 0.00e+00 (all >= 0, so optimal)
+Trip 5 PAB1-CW -> MB1-ENT: optimal 177.8 s (LP 177.8 s). Most sensitive route links: PAB1-LC->PAB1-CS1 (+1 s), OUT-MB->MB1-ENT (+1 s), OUT-PAB->OUT-MB (+1 s). LP check: duals give 177.8 s, smallest reduced cost 0.00e+00 (all >= 0, so optimal)
+Trip 6 MB4-EW -> MB4-WW: optimal 47.0 s (LP 47.0 s). Most sensitive route links: MB4-SCE->MB4-SCW (+54 s), MB4-EW->MB4-SCE (+64 s), MB4-SCW->MB4-WW (+66 s). LP check: duals give 47.0 s, smallest reduced cost 0.00e+00 (all >= 0, so optimal)
+Trip 7 MBB-LAB -> PAB2-CX: optimal 186.7 s (LP 186.7 s). Most sensitive route links: PAB1-BR->PAB1-CS (+1 s), MB1-LS->MB1-MSW (+4 s), MBB-LS->MB1-LS (+4 s). LP check: duals give 186.7 s, smallest reduced cost 0.00e+00 (all >= 0, so optimal)
+
+ROUTE SWITCH POINTS
+elevator_wait_s: trip 2 changes route at 15 (no elevator, bridge)
+elevator_wait_s: trip 1 changes route at 20 (no elevator, bridge)
+crowding_factor: trip 2 changes route at 1.5 (no elevator, no bridge)
+crowding_factor: trip 3 changes route at 1.5 (no elevator, bridge)

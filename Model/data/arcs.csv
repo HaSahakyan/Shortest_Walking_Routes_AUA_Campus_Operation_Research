@@ -1,0 +1,190 @@
+from_node,to_node,type,time_s,length_m,length_source,open,notes
+MB2-ELW,MB2-WW,corridor,4,,timed in editor,yes,
+MB2-ELE,MB2-EW,corridor,4,,timed in editor,yes,
+MB2-WW,MB2-SCW,corridor,15,,timed in editor,yes,
+MB2-EW,MB2-SCE,corridor,15,,timed in editor,yes,
+MB2-SCW,MB2-SSW,corridor,3,,timed in editor,yes,
+MB2-SCE,MB2-SSE,corridor,3,,timed in editor,yes,
+MB3-ELW,MB3-WW,corridor,4,,timed in editor,yes,
+MB3-ELE,MB3-EW,corridor,4,,timed in editor,yes,
+MB3-WW,MB3-SCW,corridor,15,,timed in editor,yes,
+MB3-EW,MB3-SCE,corridor,15,,timed in editor,yes,
+MB3-SCW,MB3-SSW,corridor,3,,timed in editor,yes,
+MB3-SCE,MB3-SSE,corridor,3,,timed in editor,yes,
+MB4-ELW,MB4-WW,corridor,4,,timed in editor,yes,
+MB4-ELE,MB4-EW,corridor,4,,timed in editor,yes,
+MB4-WW,MB4-SCW,corridor,15,,timed in editor,yes,
+MB4-EW,MB4-SCE,corridor,15,,timed in editor,yes,
+MB4-SCW,MB4-SSW,corridor,3,,timed in editor,yes,
+MB4-SCE,MB4-SSE,corridor,3,,timed in editor,yes,
+MB5-ELW,MB5-WW,corridor,4,,timed in editor,yes,
+MB5-ELE,MB5-EW,corridor,4,,timed in editor,yes,
+MB5-WW,MB5-SCW,corridor,15,,timed in editor,yes,
+MB5-EW,MB5-SCE,corridor,15,,timed in editor,yes,
+MB5-SCW,MB5-SSW,corridor,3,,timed in editor,yes,
+MB5-SCE,MB5-SSE,corridor,3,,timed in editor,yes,
+MB6-ELW,MB6-WW,corridor,4,,timed in editor,yes,
+MB6-ELE,MB6-EW,corridor,4,,timed in editor,yes,
+MB6-WW,MB6-SCW,corridor,15,,timed in editor,yes,
+MB6-EW,MB6-SCE,corridor,15,,timed in editor,yes,
+MB6-SCW,MB6-SSW,corridor,3,,timed in editor,yes,
+MB6-SCE,MB6-SSE,corridor,3,,timed in editor,yes,
+MB1-ENT,MB1-SCC,corridor,14,,timed in editor,yes,
+PAB1-WES,PAB1-CW,corridor,15.7,,timed 15 Dec,yes,"Evacuation stair door to corridor door, avg of 16, 16, 15 (measured on one floor)"
+PAB1-CW,PAB1-CX,corridor,5,,timed in editor,yes,
+PAB1-CE,PAB1-LC,corridor,5,,timed in editor,yes,
+PAB2-WES,PAB2-CW,corridor,15.7,,timed 15 Dec,yes,"Evacuation stair door to corridor door, avg of 16, 16, 15 (measured on one floor)"
+PAB2-CW,PAB2-CX,corridor,5,,timed in editor,yes,
+PAB2-CE,PAB2-LC,corridor,5,,timed in editor,yes,
+PAB2-NEJ,PAB2-NES,corridor,21,,timed in editor,yes,
+PAB3-WES,PAB3-CW,corridor,15.7,,timed 15 Dec,yes,"Evacuation stair door to corridor door, avg of 16, 16, 15 (measured on one floor)"
+PAB3-CW,PAB3-CX,corridor,5,,timed in editor,yes,
+PAB3-CE,PAB3-LC,corridor,5,,timed in editor,yes,
+PAB3-NEJ,PAB3-NES,corridor,21,,timed in editor,yes,
+PAB4-WES,PAB4-CW,corridor,15.7,,timed 15 Dec,yes,"Evacuation stair door to corridor door, avg of 16, 16, 15 (measured on one floor)"
+PAB4-CW,PAB4-CX,corridor,5,,timed in editor,yes,
+PAB4-CE,PAB4-LC,corridor,5,,timed in editor,yes,
+PAB4-NEJ,PAB4-NES,corridor,21,,timed in editor,yes,
+PAB0-ENT,PAB0-CS1,corridor,18,,timed 15 Dec,yes,PAB entrance door to stairs 18 s
+PAB0-ENT,PAB0-EL,corridor,19,,timed in editor,yes,
+MB3-BR,PAB1-BR,bridge,18,30,timed 15 Dec,yes,"Bridge 18 s, same both ways"
+MB1-ENT,OUT-MB,entrance,12,5,timed 15 Dec,yes,MB main entrance to road 12 s (outside steps 8-9 s may be included)
+PAB0-ENT,OUT-PAB,entrance,,5,placeholder,yes,Door + security delay
+OUT-MB,OUT-PAB,outdoor,50,120,timed 15 Dec,yes,MB to PAB outside 50 s
+OUT-PAB,PARK-N,outdoor,45,60,timed in editor,yes,Measure with Google Maps distance tool
+PARK-N,PARK-S,park,65,150,timed in editor,yes,Snake path; measure on site
+PAB1-CS,PAB1-LC,corridor,10,,timed 15 Dec,yes,"Stairs door to west wing door, avg over floors"
+PAB1-EL,PAB1-LC,corridor,20,,timed 15 Dec,yes,"Elevator door to west wing door, avg over floors"
+PAB1-EL,PAB1-NEJ,corridor,17,,timed 15 Dec,yes,"Elevator door to north-east block door, avg over floors"
+PAB1-CS,PAB1-NEJ,corridor,27,,timed 15 Dec,yes,"Stairs door to north-east block door, avg over floors"
+PAB2-CS,PAB2-LC,corridor,10,,timed 15 Dec,yes,"Stairs door to west wing door, avg over floors"
+PAB2-EL,PAB2-LC,corridor,20,,timed 15 Dec,yes,"Elevator door to west wing door, avg over floors"
+PAB2-EL,PAB2-NEJ,corridor,17,,timed 15 Dec,yes,"Elevator door to north-east block door, avg over floors"
+PAB2-CS,PAB2-NEJ,corridor,27,,timed 15 Dec,yes,"Stairs door to north-east block door, avg over floors"
+PAB3-CS,PAB3-LC,corridor,10,,timed 15 Dec,yes,"Stairs door to west wing door, avg over floors"
+PAB3-EL,PAB3-LC,corridor,20,,timed 15 Dec,yes,"Elevator door to west wing door, avg over floors"
+PAB3-EL,PAB3-NEJ,corridor,17,,timed 15 Dec,yes,"Elevator door to north-east block door, avg over floors"
+PAB3-CS,PAB3-NEJ,corridor,27,,timed 15 Dec,yes,"Stairs door to north-east block door, avg over floors"
+PAB4-CS,PAB4-LC,corridor,10,,timed 15 Dec,yes,"Stairs door to west wing door, avg over floors"
+PAB4-EL,PAB4-LC,corridor,20,,timed 15 Dec,yes,"Elevator door to west wing door, avg over floors"
+PAB4-EL,PAB4-NEJ,corridor,17,,timed 15 Dec,yes,"Elevator door to north-east block door, avg over floors"
+PAB4-CS,PAB4-NEJ,corridor,27,,timed 15 Dec,yes,"Stairs door to north-east block door, avg over floors"
+PAB1-EL,PAB1-BR,corridor,10,,timed 15 Dec,yes,Elevator door to bridge door
+PAB1-CS,PAB1-BR,corridor,19,,timed 15 Dec,yes,Stairs door to bridge door
+MB1-LS,MBB-LS,stairs,23/18,,timed 15 Dec,yes,"Lab stairs 1 to -1: 23 s up, 18 s down"
+MBB-LS,MBB-LAB,corridor,8,,timed 15 Dec,yes,Lab stairs to lab
+MBB-LS,MBB-ELE,corridor,17,,timed in editor,yes,added in editor
+MBB-MSE,MBB-LS,corridor,14,,timed in editor,yes,added in editor
+MBB-MSW,MBB-LS,corridor,14,,timed in editor,yes,added in editor
+MB6-SCW,MB6-SCE,corridor,17,,timed in editor,yes,added in editor
+MB1-SCC,MB1-MSW,corridor,30,,timed in editor,yes,added in editor
+MB1-MSE,MB1-SCC,corridor,30,,timed in editor,yes,added in editor
+MB1-ELE,MB1-SCC,corridor,26,,timed in editor,yes,added in editor
+MB1-ELW,MB1-SCC,corridor,26,,timed in editor,yes,added in editor
+MB1-SSW,MB1-SCC,corridor,12,,timed in editor,yes,added in editor
+MB1-SSE,MB1-SCC,corridor,12,,timed in editor,yes,added in editor
+MB2-SCE,MB2-SCW,corridor,17,,timed in editor,yes,added in editor
+MB3-SCE,MB3-SCW,corridor,17,,timed in editor,yes,added in editor
+MB4-SCW,MB4-SCE,corridor,17,,timed in editor,yes,added in editor
+MB5-SCW,MB5-SCE,corridor,17,,timed in editor,yes,added in editor
+MB2-MSW,MB2-MSE,corridor,42,,timed in editor,yes,added in editor
+PAB4-CX,PAB4-CE,corridor,33,,timed in editor,yes,added in editor
+PAB3-CX,PAB3-CE,corridor,33,,timed in editor,yes,added in editor
+PAB2-CX,PAB2-CE,corridor,33,,timed in editor,yes,added in editor
+PAB1-CX,PAB1-CE,corridor,33,,timed in editor,yes,added in editor
+PAB1-CS1,PAB0-CS1,stairs,34/27,,timed 15 Dec,yes,"Entrance-level flight: 34 s up, 27 s down"
+PAB1-CS1,PAB1-CS,corridor,4,,timed in editor,yes,added in editor
+PAB1-CS1,PAB1-BR,corridor,16,,timed in editor,yes,added in editor
+PAB1-CS1,PAB1-LC,corridor,13,,timed in editor,yes,added in editor
+PAB1-CE,PAB1-UE,corridor,25,,timed in editor,yes,added in editor
+MB6-EW,MB6-MSE,corridor,9,,timed in editor,yes,added in editor
+MB6-MSW,MB6-WW,corridor,9,,timed in editor,yes,added in editor
+MB2-MSW,MB2-WW,corridor,9,,timed in editor,yes,added in editor
+MB2-MSE,MB2-EW,corridor,9,,timed in editor,yes,added in editor
+MB3-BR,MB3-MSW,corridor,3,,timed in editor,yes,added in editor
+MB3-MSW,MB3-WW,corridor,9,,timed in editor,yes,added in editor
+MB3-EW,MB3-MSE,corridor,9,,timed in editor,yes,added in editor
+MB4-MSE,MB4-EW,corridor,9,,timed in editor,yes,added in editor
+MB4-MSW,MB4-WW,corridor,9,,timed in editor,yes,added in editor
+MB5-MSE,MB5-EW,corridor,7,,timed in editor,yes,added in editor
+MB5-MSW,MB5-WW,corridor,9,,timed in editor,yes,added in editor
+MB1-MSW,MB1-LS,corridor,8,,timed in editor,yes,added in editor
+MB1-LS,MB1-MSE,corridor,8,,timed in editor,yes,added in editor
+MB1-MSE,MB1-ELE,corridor,14,,timed in editor,yes,added in editor
+MB1-MSW,MB1-ELW,corridor,14,,timed in editor,yes,added in editor
+MBB-MSW,MB1-MSW,stairs,21,,timed in editor,yes,1 floor
+MB1-MSW,MB2-MSW,stairs,21,,timed in editor,yes,1 floor
+MB2-MSW,MB3-MSW,stairs,21,,timed in editor,yes,1 floor
+MB3-MSW,MB4-MSW,stairs,21,,timed in editor,yes,1 floor
+MB4-MSW,MB5-MSW,stairs,21,,timed in editor,yes,1 floor
+MB5-MSW,MB6-MSW,stairs,21,,timed in editor,yes,1 floor
+MBB-MSE,MB1-MSE,stairs,21,,timed in editor,yes,1 floor
+MB1-MSE,MB2-MSE,stairs,21,,timed in editor,yes,1 floor
+MB2-MSE,MB3-MSE,stairs,21,,timed in editor,yes,1 floor
+MB3-MSE,MB4-MSE,stairs,21,,timed in editor,yes,1 floor
+MB4-MSE,MB5-MSE,stairs,21,,timed in editor,yes,1 floor
+MB5-MSE,MB6-MSE,stairs,21,,timed in editor,yes,1 floor
+MB1-ELW,MB2-ELW,elevator,4.5,,timed in editor,yes,
+MB1-ELW,MB3-ELW,elevator,9,,timed in editor,yes,
+MB1-ELW,MB4-ELW,elevator,13.5,,timed in editor,yes,
+MB1-ELW,MB5-ELW,elevator,18,,timed in editor,yes,
+MB1-ELW,MB6-ELW,elevator,22.5,,timed in editor,yes,
+MB2-ELW,MB3-ELW,elevator,4.5,,timed in editor,yes,
+MB2-ELW,MB4-ELW,elevator,9,,timed in editor,yes,
+MB2-ELW,MB5-ELW,elevator,13.5,,timed in editor,yes,
+MB2-ELW,MB6-ELW,elevator,18,,timed in editor,yes,
+MB3-ELW,MB4-ELW,elevator,4.5,,timed in editor,yes,
+MB3-ELW,MB5-ELW,elevator,9,,timed in editor,yes,
+MB3-ELW,MB6-ELW,elevator,13.5,,timed in editor,yes,
+MB4-ELW,MB5-ELW,elevator,4.5,,timed in editor,yes,
+MB4-ELW,MB6-ELW,elevator,9,,timed in editor,yes,
+MB5-ELW,MB6-ELW,elevator,4.5,,timed in editor,yes,
+MBB-ELE,MB1-ELE,elevator,4.5,,timed in editor,yes,
+MBB-ELE,MB2-ELE,elevator,9,,timed in editor,yes,
+MBB-ELE,MB3-ELE,elevator,13.5,,timed in editor,yes,
+MBB-ELE,MB4-ELE,elevator,18,,timed in editor,yes,
+MBB-ELE,MB5-ELE,elevator,22.5,,timed in editor,yes,
+MBB-ELE,MB6-ELE,elevator,27,,timed in editor,yes,
+MB1-ELE,MB2-ELE,elevator,4.5,,timed in editor,yes,
+MB1-ELE,MB3-ELE,elevator,9,,timed in editor,yes,
+MB1-ELE,MB4-ELE,elevator,13.5,,timed in editor,yes,
+MB1-ELE,MB5-ELE,elevator,18,,timed in editor,yes,
+MB2-ELE,MB3-ELE,elevator,4.5,,timed in editor,yes,
+MB2-ELE,MB4-ELE,elevator,9,,timed in editor,yes,
+MB2-ELE,MB5-ELE,elevator,13.5,,timed in editor,yes,
+MB2-ELE,MB6-ELE,elevator,18,,timed in editor,yes,
+MB3-ELE,MB4-ELE,elevator,4.5,,timed in editor,yes,
+MB3-ELE,MB5-ELE,elevator,9,,timed in editor,yes,
+MB3-ELE,MB6-ELE,elevator,13.5,,timed in editor,yes,
+MB4-ELE,MB5-ELE,elevator,4.5,,timed in editor,yes,
+MB4-ELE,MB6-ELE,elevator,9,,timed in editor,yes,
+MB5-ELE,MB6-ELE,elevator,4.5,,timed in editor,yes,
+MB1-SSW,MB2-SSW,stairs,21,,timed in editor,yes,1 floor
+MB2-SSW,MB3-SSW,stairs,21,,timed in editor,yes,1 floor
+MB3-SSW,MB4-SSW,stairs,21,,timed in editor,yes,1 floor
+MB4-SSW,MB5-SSW,stairs,21,,timed in editor,yes,1 floor
+MB5-SSW,MB6-SSW,stairs,21,,timed in editor,yes,1 floor
+MB1-SSE,MB2-SSE,stairs,21,,timed in editor,yes,1 floor
+MB2-SSE,MB3-SSE,stairs,21,,timed in editor,yes,1 floor
+MB3-SSE,MB4-SSE,stairs,21,,timed in editor,yes,1 floor
+MB4-SSE,MB5-SSE,stairs,21,,timed in editor,yes,1 floor
+MB5-SSE,MB6-SSE,stairs,21,,timed in editor,yes,1 floor
+PAB1-CS,PAB2-CS,stairs,,,per_floor,yes,1 floor
+PAB2-CS,PAB3-CS,stairs,,,per_floor,yes,1 floor
+PAB3-CS,PAB4-CS,stairs,,,per_floor,yes,1 floor
+PAB0-EL,PAB1-EL,elevator,9,,timed in editor,yes,
+PAB0-EL,PAB2-EL,elevator,14,,timed in editor,yes,
+PAB0-EL,PAB3-EL,elevator,19,,timed in editor,yes,
+PAB0-EL,PAB4-EL,elevator,25,,timed in editor,yes,
+PAB1-EL,PAB2-EL,elevator,5,,timed in editor,yes,
+PAB1-EL,PAB3-EL,elevator,10,,timed in editor,yes,
+PAB1-EL,PAB4-EL,elevator,15,,timed in editor,yes,
+PAB2-EL,PAB3-EL,elevator,5,,timed in editor,yes,
+PAB2-EL,PAB4-EL,elevator,10,,timed in editor,yes,
+PAB3-EL,PAB4-EL,elevator,5,,timed in editor,yes,
+PAB1-WES,PAB2-WES,stairs,,,per_floor,yes,1 floor
+PAB2-WES,PAB3-WES,stairs,,,per_floor,yes,1 floor
+PAB3-WES,PAB4-WES,stairs,,,per_floor,yes,1 floor
+PAB2-NES,PAB3-NES,stairs,,,per_floor,yes,1 floor
+PAB3-NES,PAB4-NES,stairs,,,per_floor,yes,1 floor
+MB6-ELE,MB1-ELE,elevator,22.5,,timed in editor,yes,added in editor

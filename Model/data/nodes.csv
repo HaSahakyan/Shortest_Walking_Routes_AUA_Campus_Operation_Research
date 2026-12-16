@@ -1,0 +1,111 @@
+node_id,building,floor,level,type,x_px,y_px,sheet,coord_source,description
+MBB-MSW,MB,B,-1,stair,1241,1289,MB-B-1,placed in editor,Main stairs west
+MBB-MSE,MB,B,-1,stair,1970,1311,MB-B-1,placed in editor,Main stairs east
+MBB-ELE,MB,B,-1,elevator,1966,1397,MB-B-1,placed in editor,Elevator lobby east
+MB1-MSW,MB,1,1,stair,1320,1224,MB-1-1,placed in editor,Main stairs west
+MB1-MSE,MB,1,1,stair,1878,1229,MB-1-1,placed in editor,Main stairs east
+MB1-ELW,MB,1,1,elevator,1272,1348,MB-1-1,placed in editor,Elevator lobby west
+MB1-ELE,MB,1,1,elevator,1929,1348,MB-1-1,placed in editor,Elevator lobby east
+MB1-SCC,MB,1,1,junction,1601,1733,MB-1-1,placed in editor,South corridor centre
+MB1-SSW,MB,1,1,stair,1326,1748,MB-1-1,placed in editor,South stairs west
+MB1-SSE,MB,1,1,stair,1880,1750,MB-1-1,placed in editor,South stairs east
+MB2-MSW,MB,2,2,stair,1140,1134,MB-2-2,placed in editor,Main stairs west
+MB2-MSE,MB,2,2,stair,2197,1139,MB-2-2,placed in editor,Main stairs east
+MB2-ELW,MB,2,2,elevator,1293,1273,MB-2-2,"MB-3 template, aligned",Elevator lobby west
+MB2-ELE,MB,2,2,elevator,2047,1269,MB-2-2,placed in editor,Elevator lobby east
+MB2-WW,MB,2,2,junction,1233,1424,MB-2-2,"MB-3 template, aligned",West wing corridor
+MB2-EW,MB,2,2,junction,2145,1403,MB-2-2,placed in editor,East wing corridor
+MB2-SCW,MB,2,2,junction,1436,1725,MB-2-2,"MB-3 template, aligned",South corridor west
+MB2-SCE,MB,2,2,junction,1898,1723,MB-2-2,"MB-3 template, aligned",South corridor east
+MB2-SSW,MB,2,2,stair,1375,1775,MB-2-2,"MB-3 template, aligned",South stairs west
+MB2-SSE,MB,2,2,stair,1959,1773,MB-2-2,placed in editor,South stairs east
+MB3-MSW,MB,3,3,stair,1128,1163,MB-3-1,placed in editor,Main stairs west
+MB3-MSE,MB,3,3,stair,2181,1165,MB-3-1,placed in editor,Main stairs east
+MB3-ELW,MB,3,3,elevator,1308,1333,MB-3-1,placed in editor,Elevator lobby west
+MB3-ELE,MB,3,3,elevator,2030,1300,MB-3-1,placed in editor,Elevator lobby east
+MB3-WW,MB,3,3,junction,1220,1450,MB-3-1,digitized,West wing corridor
+MB3-EW,MB,3,3,junction,2110,1450,MB-3-1,digitized,East wing corridor
+MB3-SCW,MB,3,3,junction,1420,1750,MB-3-1,digitized,South corridor west
+MB3-SCE,MB,3,3,junction,1880,1750,MB-3-1,digitized,South corridor east
+MB3-SSW,MB,3,3,stair,1360,1800,MB-3-1,digitized,South stairs west
+MB3-SSE,MB,3,3,stair,1940,1800,MB-3-1,placed in editor,South stairs east
+MB4-MSW,MB,4,4,stair,1129,1162,MB-4-1,placed in editor,Main stairs west
+MB4-MSE,MB,4,4,stair,2175,1166,MB-4-1,placed in editor,Main stairs east
+MB4-ELW,MB,4,4,elevator,1276,1295,MB-4-1,placed in editor,Elevator lobby west
+MB4-ELE,MB,4,4,elevator,2024,1298,MB-4-1,"MB-3 template, aligned",Elevator lobby east
+MB4-WW,MB,4,4,junction,1216,1445,MB-4-1,"MB-3 template, aligned",West wing corridor
+MB4-EW,MB,4,4,junction,2103,1448,MB-4-1,"MB-3 template, aligned",East wing corridor
+MB4-SCW,MB,4,4,junction,1414,1744,MB-4-1,"MB-3 template, aligned",South corridor west
+MB4-SCE,MB,4,4,junction,1873,1746,MB-4-1,"MB-3 template, aligned",South corridor east
+MB4-SSW,MB,4,4,stair,1354,1794,MB-4-1,placed in editor,South stairs west
+MB4-SSE,MB,4,4,stair,1932,1796,MB-4-1,placed in editor,South stairs east
+MB5-MSW,MB,5,5,stair,1150,1148,MB-5-1,placed in editor,Main stairs west
+MB5-MSE,MB,5,5,stair,2197,1145,MB-5-1,placed in editor,Main stairs east
+MB5-ELW,MB,5,5,elevator,1292,1285,MB-5-1,placed in editor,Elevator lobby west
+MB5-ELE,MB,5,5,elevator,2041,1285,MB-5-1,placed in editor,Elevator lobby east
+MB5-WW,MB,5,5,junction,1232,1435,MB-5-1,"MB-3 template, aligned",West wing corridor
+MB5-EW,MB,5,5,junction,2121,1435,MB-5-1,"MB-3 template, aligned",East wing corridor
+MB5-SCW,MB,5,5,junction,1432,1735,MB-5-1,"MB-3 template, aligned",South corridor west
+MB5-SCE,MB,5,5,junction,1947,1730,MB-5-1,placed in editor,South corridor east
+MB5-SSW,MB,5,5,stair,1372,1785,MB-5-1,"MB-3 template, aligned",South stairs west
+MB5-SSE,MB,5,5,stair,1952,1784,MB-5-1,"MB-3 template, aligned",South stairs east
+MB6-MSW,MB,6,6,stair,1119,1169,MB-6-1,placed in editor,Main stairs west
+MB6-MSE,MB,6,6,stair,2201,1160,MB-6-1,placed in editor,Main stairs east
+MB6-ELW,MB,6,6,elevator,1283,1314,MB-6-1,placed in editor,Elevator lobby west
+MB6-ELE,MB,6,6,elevator,2039,1317,MB-6-1,placed in editor,Elevator lobby east
+MB6-WW,MB,6,6,junction,1217,1490,MB-6-1,placed in editor,West wing corridor
+MB6-EW,MB,6,6,junction,2080,1454,MB-6-1,placed in editor,East wing corridor
+MB6-SCW,MB,6,6,junction,1392,1724,MB-6-1,placed in editor,South corridor west
+MB6-SCE,MB,6,6,junction,1890,1726,MB-6-1,placed in editor,South corridor east
+MB6-SSW,MB,6,6,stair,1361,1818,MB-6-1,"MB-3 template, aligned",South stairs west
+MB6-SSE,MB,6,6,stair,1946,1821,MB-6-1,placed in editor,South stairs east
+MB1-ENT,MB,1,1,entrance,1600,1961,MB-1-1,placed in editor,"Main entrance (south, Baghramyan Ave)"
+MB3-BR,MB,3,3,bridge,1040,1030,MB-3-1,placed in editor,Bridge door to PAB (168 cm door)
+PAB1-WES,PAB,1,3,stair,876,1313,PAB-1-1,placed in editor,West evacuation stairs
+PAB1-CW,PAB,1,3,junction,1126,1277,PAB-1-1,placed in editor,"Main corridor, west end"
+PAB1-CX,PAB,1,3,junction,1124,1179,PAB-1-1,placed in editor,Main corridor at north exit
+PAB1-CE,PAB,1,3,junction,1820,1170,PAB-1-1,digitized,"Main corridor, east end"
+PAB1-LC,PAB,1,3,junction,1821,1284,PAB-1-1,placed in editor,Lower corridor to core
+PAB1-CS,PAB,1,3,stair,2061,1283,PAB-1-1,placed in editor,Central stairs (by elevators)
+PAB1-EL,PAB,1,3,elevator,2278,1236,PAB-1-1,placed in editor,Elevator bay
+PAB1-NEJ,PAB,1,3,junction,2278,986,PAB-1-1,placed in editor,North-east block junction
+PAB2-WES,PAB,2,4,stair,854,1351,PAB-2-1,"PAB-1 template, aligned",West evacuation stairs
+PAB2-CW,PAB,2,4,junction,1122,1323,PAB-2-1,placed in editor,"Main corridor, west end"
+PAB2-CX,PAB,2,4,junction,1124,1224,PAB-2-1,placed in editor,Main corridor at north exit
+PAB2-CE,PAB,2,4,junction,1864,1229,PAB-2-1,placed in editor,"Main corridor, east end"
+PAB2-LC,PAB,2,4,junction,1863,1358,PAB-2-1,placed in editor,Lower corridor to core
+PAB2-CS,PAB,2,4,stair,2111,1351,PAB-2-1,placed in editor,Central stairs (by elevators)
+PAB2-EL,PAB,2,4,elevator,2352,1303,PAB-2-1,placed in editor,Elevator bay
+PAB2-NEJ,PAB,2,4,junction,2349,1036,PAB-2-1,placed in editor,North-east block junction
+PAB2-NES,PAB,2,4,stair,2694,748,PAB-2-1,placed in editor,North-east stairs
+PAB3-WES,PAB,3,5,stair,885,1367,PAB-3-1,"PAB-1 template, aligned",West evacuation stairs
+PAB3-CW,PAB,3,5,junction,1145,1344,PAB-3-1,placed in editor,"Main corridor, west end"
+PAB3-CX,PAB,3,5,junction,1149,1232,PAB-3-1,placed in editor,Main corridor at north exit
+PAB3-CE,PAB,3,5,junction,1881,1231,PAB-3-1,"PAB-1 template, aligned","Main corridor, east end"
+PAB3-LC,PAB,3,5,junction,1886,1362,PAB-3-1,placed in editor,Lower corridor to core
+PAB3-CS,PAB,3,5,stair,2132,1358,PAB-3-1,placed in editor,Central stairs (by elevators)
+PAB3-EL,PAB,3,5,elevator,2364,1294,PAB-3-1,"PAB-1 template, aligned",Elevator bay
+PAB3-NEJ,PAB,3,5,junction,2358,1038,PAB-3-1,placed in editor,North-east block junction
+PAB3-NES,PAB,3,5,stair,2696,759,PAB-3-1,placed in editor,North-east stairs
+PAB4-WES,PAB,4,6,stair,903,1364,PAB-4-1,"PAB-1 template, aligned",West evacuation stairs
+PAB4-CW,PAB,4,6,junction,1281,1344,PAB-4-1,placed in editor,"Main corridor, west end"
+PAB4-CX,PAB,4,6,junction,1282,1236,PAB-4-1,placed in editor,Main corridor at north exit
+PAB4-CE,PAB,4,6,junction,1890,1228,PAB-4-1,"PAB-1 template, aligned","Main corridor, east end"
+PAB4-LC,PAB,4,6,junction,1898,1359,PAB-4-1,placed in editor,Lower corridor to core
+PAB4-CS,PAB,4,6,stair,2132,1358,PAB-4-1,placed in editor,Central stairs (by elevators)
+PAB4-EL,PAB,4,6,elevator,2368,1290,PAB-4-1,placed in editor,Elevator bay
+PAB4-NEJ,PAB,4,6,junction,2367,1039,PAB-4-1,placed in editor,North-east block junction
+PAB4-NES,PAB,4,6,stair,2706,753,PAB-4-1,placed in editor,North-east stairs
+PAB0-ENT,PAB,0,2,entrance,2189,1557,PAB-0-1,placed in editor,Main entrance (entrance level)
+PAB0-CS1,PAB,0,2,stair,2238,1304,PAB-0-1,placed in editor,Central stairs (by elevators)
+PAB0-EL,PAB,0,2,elevator,2317,1255,PAB-0-1,placed in editor,Elevator bay
+PAB1-BR,PAB,1,3,bridge,2404,1181,PAB-1-1,placed in editor,Bridge door to MB
+OUT-MB,Outdoor,,0,outdoor,1527,1522,SITE-1,placed in editor,Street crossing south of MB main entrance
+OUT-PAB,Outdoor,,0,outdoor,1223,1286,SITE-1,placed in editor,Outside PAB main entrance (position to confirm)
+PARK-N,Outdoor,,0,outdoor,1140,960,SITE-1,placed on site map,"Triangle Park, south gate by the fountain (nearest campus)"
+PARK-S,Outdoor,,0,outdoor,1206,410,SITE-1,placed in editor,"Triangle Park, north tip"
+MBB-LAB,MB,B,-1,room,1613,1122,MB-B-1,placed in editor,"Lab, MB floor -1 (8 s from the lab stairs)"
+MB1-LS,MB,1,1,stair,1596,1198,MB-1-1,placed in editor,"Lab stairs, top (MB floor 1); position to confirm"
+MBB-LS,MB,B,-1,stair,1613,1180,MB-B-1,placed in editor,"Lab stairs, bottom (MB floor -1)"
+PAB1-CS1,PAB,1,3,stair,2166,1313,PAB-1-1,placed in editor,Stairs from PAB 0 to 1 floor
+PAB1-UE,PAB,1,3,entrance,2021,909,PAB-1-1,placed in editor,Union Entrance

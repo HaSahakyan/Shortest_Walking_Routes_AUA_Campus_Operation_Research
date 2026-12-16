@@ -1,0 +1,15 @@
+file,original_file,building,floor,plan_label,taken,device,notes
+MB/MB-B-1.jpg,IMG_0212.JPG,Main Building,B,"Main building, -1st floor",2026-12-14 12:23,iPhone 13,"Yellow glare mark over the legend; plan area readable. Basement exits and ramp/annex to the north-east"
+MB/MB-1-1.jpg,IMG_2733.JPG,Main Building,1,"Main building, 1st floor",2026-12-14 12:23,iPhone 12 Pro,"Main entrance (2 exits at bottom), auditorium, long north-east wing"
+MB/MB-2-1.jpg,IMG_0211.JPG,Main Building,2,"Main building, 2nd floor",2026-12-14 12:21,iPhone 13,"Some glare on legend; MB-2-2 is the cleaner copy"
+MB/MB-2-2.jpg,IMG_2732.JPG,Main Building,2,"Main building, 2nd floor",2026-12-14 12:22,iPhone 12 Pro,"Preferred copy for floor 2"
+MB/MB-3-1.jpg,IMG_0210.JPG,Main Building,3,"Main building, 3rd floor",2026-12-14 12:21,iPhone 13,"Bridge to PAB on the north-west side; bridge door 168 cm measured"
+MB/MB-4-1.jpg,IMG_0209.JPG,Main Building,4,"Main building, 4th floor",2026-12-14 12:20,iPhone 13,"Glare on legend; plan readable"
+MB/MB-5-1.jpg,IMG_0208.JPG,Main Building,5,"Main building, 5th floor",2026-12-14 12:20,iPhone 13,
+MB/MB-6-1.jpg,IMG_0206.JPG,Main Building,6,"Main building, 6th floor",2026-12-14 12:19,iPhone 13,"Top floor"
+PAB/PAB-0-1.jpg,IMG_2731.JPG,PAB,0,"Paramaz Avedisian building, main entrance",2026-12-14 12:18,iPhone 12 Pro,"Entrance level only (rest dashed); 6 exits"
+PAB/PAB-1-1.jpg,IMG_0204.JPG,PAB,1,"Paramaz Avedisian building, 1st floor",2026-12-14 12:09,iPhone 13,"Bridge to MB on the east side; bridge door 168 cm measured"
+PAB/PAB-2-1.jpg,IMG_2728.JPG,PAB,2,"Paramaz Avedisian building, 2nd floor",2026-12-14 12:16,iPhone 12 Pro,"Reflection over the plan; readable"
+PAB/PAB-3-1.jpg,IMG_2729.JPG,PAB,3,"Paramaz Avedisian building, 3rd floor",2026-12-14 12:17,iPhone 12 Pro,"Reflection over the plan; readable"
+PAB/PAB-4-1.jpg,IMG_2730.JPG,PAB,4,"Paramaz Avedisian building, 4th floor",2026-12-14 12:18,iPhone 12 Pro,"Reflection over the plan; readable"
+SITE/SITE-1.png,Screenshot_2026-12-15_at_15.35.31.png,Site,site,"Yandex Maps site plan: MB (Baghramyan 40), PAB, Triangle Park, Ler Kamsar St, Baghramyan Ave",2026-12-15 15:35,Yandex Maps screenshot,"30 m scale bar bottom right; sample measurement 31.7 m along MB south frontage; use for outdoor and park arc lengths"

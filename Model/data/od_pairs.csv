@@ -1,0 +1,8 @@
+pair_id,origin,destination,description
+1,MB1-ENT,PAB4-NES,MB main entrance to PAB 4th floor north-east
+2,PAB0-ENT,MB6-MSE,PAB entrance to MB 6th floor east stairs
+3,MB2-SCW,PAB2-CX,MB 2nd floor south corridor to PAB 2nd floor main corridor
+4,MB5-WW,PAB3-CW,MB 5th floor west wing to PAB 3rd floor west end
+5,PAB1-CW,MB1-ENT,PAB 1st floor west end to MB main entrance
+6,MB4-EW,MB4-WW,"Within MB 4th floor, east wing to west wing"
+7,MBB-LAB,PAB2-CX,MB -1 lab to PAB 2nd floor main corridor

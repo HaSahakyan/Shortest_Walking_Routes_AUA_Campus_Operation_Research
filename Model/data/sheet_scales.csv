@@ -1,0 +1,14 @@
+sheet,reference_sheet,ratio_to_reference,m_per_px,source,notes
+MB-B-1,MB-3-1,1.0044,,plan matching,Leave m_per_px blank: computed as reference m_per_px / ratio
+MB-1-1,MB-3-1,0.994,,plan matching,Leave m_per_px blank: computed as reference m_per_px / ratio
+MB-2-2,MB-3-1,1.006,,plan matching,Leave m_per_px blank: computed as reference m_per_px / ratio
+MB-3-1,MB-3-1,1,0.05,placeholder,REFERENCE: tape-measure one long straight corridor; m_per_px = metres / pixel length on this sheet
+MB-4-1,MB-3-1,0.9966,,plan matching,Leave m_per_px blank: computed as reference m_per_px / ratio
+MB-5-1,MB-3-1,0.999,,plan matching,Leave m_per_px blank: computed as reference m_per_px / ratio
+MB-6-1,MB-3-1,1.0079,,plan matching,Leave m_per_px blank: computed as reference m_per_px / ratio
+PAB-0-1,PAB-1-1,0.9883,,plan matching,Leave m_per_px blank: computed as reference m_per_px / ratio
+PAB-1-1,PAB-1-1,1,0.05,placeholder,REFERENCE: tape-measure one long straight corridor; m_per_px = metres / pixel length on this sheet
+PAB-2-1,PAB-1-1,1.0544,,plan matching,Leave m_per_px blank: computed as reference m_per_px / ratio
+PAB-3-1,PAB-1-1,1.0484,,plan matching,Leave m_per_px blank: computed as reference m_per_px / ratio
+PAB-4-1,PAB-1-1,1.0386,,plan matching,Leave m_per_px blank: computed as reference m_per_px / ratio
+SITE-1,SITE-1,1,0.1524,Yandex map 31.7 m line,Site map: 31.7 m measured line = 208 px
